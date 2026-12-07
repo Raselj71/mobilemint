@@ -613,6 +613,90 @@ export const apps: App[] = [
     },
   },
   {
+    slug: "octopus-balance",
+    name: "HK Card Balance for Octopus",
+    tagline: "Tap your Octopus card, see your balance in your own currency.",
+    category: "Navigation",
+    status: "coming-soon",
+    platforms: ["Android"],
+    accent: { from: "#2DAAAA", to: "#071E21", ink: "#031012" },
+    glyph: "scan",
+    iconSrc: "/apps/octopus-balance/icon.png",
+    screenshots: [
+      "/apps/octopus-balance/screens/01-tap.png",
+      "/apps/octopus-balance/screens/02-balance.png",
+      "/apps/octopus-balance/screens/03-overdraft.png",
+      "/apps/octopus-balance/screens/04-cards.png",
+      "/apps/octopus-balance/screens/06-refund.png",
+      "/apps/octopus-balance/screens/07-phrases.png",
+    ],
+    storeUrl: "https://play.google.com/store/apps/details?id=com.mobilemint.octopusbalance",
+    version: "1.0.0",
+    updated: "2026-12-08",
+    short:
+      "Check your Hong Kong Octopus card balance in a tap, in your own currency — made for travellers, in 9 languages.",
+    description: [
+      "Hold your Octopus card to the back of your phone and see what's left on it at once — in Hong Kong dollars and in your home currency. The app estimates roughly how many MTR trips your balance still covers, and if the card has gone below zero it tells you what you owe before you get stuck at the gate.",
+      "An Octopus keeps no readable trip history, so the app builds a balance log from the scans you make and shows how much has changed since the last one. A built-in guide covers adding value, getting your On-Loan deposit back before you fly home, the Airport Express, and Chinese phrases to show the staff. English, 한국어, 中文, 日本語, ไทย, Tiếng Việt, Bahasa Indonesia and Español. Reading your card needs no internet, and the app can never change it. Unofficial — not affiliated with Octopus Cards Limited or MTR Corporation.",
+    ],
+    features: [
+      { icon: "scan", title: "Instant balance", body: "Tap an Octopus card and see the balance in Hong Kong dollars and your own currency." },
+      { icon: "chart", title: "Rides left", body: "An honest estimate of how many MTR trips your balance covers, and a clear warning when the card is below zero." },
+      { icon: "compass", title: "Traveller's guide", body: "How to add value, how to get your On-Loan deposit back before you leave, and Chinese phrases to show the staff." },
+      { icon: "lock", title: "Your card stays yours", body: "No account. Card data is stored on your phone and never uploaded, and the app can never write to your card." },
+    ],
+    screens: [
+      { kind: "scan", title: "Tap card" },
+      { kind: "stat", title: "Balance" },
+    ],
+    privacy: {
+      lastUpdated: "2026-12-08",
+      summary:
+        "Your card is read on your device, and your balance and balance log are stored only on your phone — that data is never uploaded. There is no account. The app fetches currency exchange rates once a day, is free and ad-supported, and reports anonymous usage and crash information to Google Firebase so we can see what breaks and what gets used.",
+      collectsPersonalData: false,
+      accountRequired: false,
+      showsAds: true,
+      usesAnalytics: true,
+      sharesWithThirdParties: true,
+      childDirected: false,
+      dataPoints: [
+        { type: "NFC card reading", purpose: "Used only to read your Octopus card's balance and card number when you hold it to your phone. The app can read the card but never modify it, and it cannot add value." },
+        { type: "Card data (on device)", purpose: "Balances from each scan, and any name you give a card, are saved locally on your phone to build its balance log. They are never uploaded, and you can erase them at any time in Settings." },
+        { type: "Exchange rates", purpose: "Once a day the app downloads public currency exchange rates to show your balance in your home currency. The request contains no card data and nothing about you beyond what any web request carries (such as your IP address)." },
+        { type: "Advertising identifier", purpose: "Your device's advertising ID and coarse device information are used by Google AdMob to show ads and to limit how often you see the same one. This is handled by Google, not by us — we never receive it." },
+        { type: "Usage events", purpose: "Anonymous counts of what happens in the app — that a scan succeeded, that a scan failed and why, that a guide topic was opened, that the language or currency was changed. Never your balance, your card number or a card's name: no card data is included in any event." },
+        { type: "Crash and performance diagnostics", purpose: "If the app crashes or runs slowly, the device model, OS version, app version and a stack trace are sent so the fault can be found and fixed." },
+      ],
+      thirdParties: [
+        {
+          name: "Google AdMob",
+          purpose: "Shows the ads that keep the app free, and applies frequency limits so the same ad is not repeated.",
+          policyUrl: "https://policies.google.com/privacy",
+        },
+        {
+          name: "Google Firebase (Analytics, Crashlytics, Performance Monitoring)",
+          purpose: "Anonymous usage counts, crash reports and performance measurements. No card data is ever sent.",
+          policyUrl: "https://firebase.google.com/support/privacy",
+        },
+        {
+          name: "ExchangeRate-API (open.er-api.com)",
+          purpose: "Supplies the daily currency exchange rates used to convert your balance. No card or personal data is sent.",
+          policyUrl: "https://www.exchangerate-api.com/terms",
+        },
+      ],
+      dataDeletion: {
+        summary:
+          "Your card data lives on your phone alone, so erasing it is immediate and needs no request to us. Anonymous usage and crash reports held by Firebase are not tied to your identity; uninstalling stops any further reporting, and you can ask us to purge what has already been collected.",
+        steps: [
+          "Open the app and go to the Settings tab.",
+          "Under Data, tap \"Delete local data\".",
+          "Confirm. Every saved card, its name, its balance log and the cached exchange rates are removed from the phone straight away.",
+          "To remove everything at once instead, uninstall the app — all of its local data goes with it.",
+        ],
+      },
+    },
+  },
+  {
     slug: "sg-card-balance",
     name: "Singapore MRT Bus Card Balance",
     tagline: "Tap your EZ-Link or NETS FlashPay card, see your balance and every trip.",
