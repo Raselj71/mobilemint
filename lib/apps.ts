@@ -915,11 +915,12 @@ export const apps: App[] = [
     name: "Singapore Bus & MRT Live",
     tagline: "Live buses, MRT crowds, taxis, parking and weather on one Singapore map.",
     category: "Navigation",
-    status: "coming-soon",
+    status: "live",
     platforms: ["Android"],
     accent: { from: "#EF4D5B", to: "#D92D3B", ink: "#3A0710" },
     glyph: "compass",
     iconSrc: "/apps/singapore-bus-mrt-live/icon.png",
+    storeUrl: "https://play.google.com/store/apps/details?id=com.mobilemint.sgtransitlive",
     version: "0.1.0",
     updated: "2026-11-09",
     short:
