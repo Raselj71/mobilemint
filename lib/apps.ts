@@ -817,7 +817,7 @@ export const apps: App[] = [
     name: "Malaysia MRT, LRT & Bus Map",
     tagline: "An offline train and bus map for Kuala Lumpur and Malaysia, with directions and live buses.",
     category: "Navigation",
-    status: "coming-soon",
+    status: "live",
     platforms: ["Android"],
     accent: { from: "#1E7FD0", to: "#0B5FA5", ink: "#04233F" },
     glyph: "compass",
@@ -830,6 +830,7 @@ export const apps: App[] = [
       "/apps/malaysia-transit-map/screens/05-passport.png",
       "/apps/malaysia-transit-map/screens/06-intercity.png",
     ],
+    storeUrl: "https://play.google.com/store/apps/details?id=com.mobilemint.klmetromap",
     version: "0.1.0",
     updated: "2026-10-21",
     short:
