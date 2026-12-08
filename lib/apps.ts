@@ -617,7 +617,7 @@ export const apps: App[] = [
     name: "HK Card Balance for Octopus",
     tagline: "Tap your Octopus card, see your balance in your own currency.",
     category: "Navigation",
-    status: "coming-soon",
+    status: "live",
     platforms: ["Android"],
     accent: { from: "#2DAAAA", to: "#071E21", ink: "#031012" },
     glyph: "scan",
