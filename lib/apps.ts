@@ -998,6 +998,73 @@ export const apps: App[] = [
     },
   },
   {
+    slug: "clear-path",
+    name: "Clear Path",
+    tagline: "Untangle the arrows. One clear path at a time.",
+    category: "Games",
+    status: "coming-soon",
+    platforms: ["Android"],
+    accent: { from: "#5B7FF7", to: "#2F5BEA", ink: "#0C1A4A" },
+    glyph: "arrow",
+    iconSrc: "/apps/clear-path/icon.png",
+    screenshots: [
+      "/apps/clear-path/screens/01-play.png",
+      "/apps/clear-path/screens/02-praise.png",
+      "/apps/clear-path/screens/03-win.png",
+      "/apps/clear-path/screens/04-daily.png",
+      "/apps/clear-path/screens/05-big.png",
+      "/apps/clear-path/screens/06-dark.png",
+    ],
+    version: "0.5.0",
+    updated: "2026-12-10",
+    short:
+      "A calm arrow puzzle: tap an arrow with a clear path and it slides off the board. 1,000 levels plus a new puzzle every day.",
+    description: [
+      "Clear Path is a relaxing logic puzzle. The board is full of tangled arrows. Tap one, and if nothing is in its way it slides out. Find the right order and clear them all.",
+      "There is no timer and there are no lives to lose. A wrong tap costs a star, never the game, and you can undo as often as you like. Every one of the 1,000 levels has been checked to be solvable, and boards grow from a few arrows to large mazes you can scroll and zoom.",
+    ],
+    features: [
+      { icon: "arrow", title: "1,000 levels", body: "Start small, then take on boards so large that you scroll and zoom to solve them." },
+      { icon: "calendar", title: "Daily challenge", body: "A new puzzle every day. Keep your streak and finish the month for a trophy." },
+      { icon: "leaf", title: "No timer, no lives", body: "Think as long as you want. Undo is unlimited and every level can be solved." },
+      { icon: "moon", title: "Light and dark", body: "Pick a theme or follow your phone. Leave any time and your game is saved." },
+    ],
+    screens: [
+      { kind: "stat", title: "Levels" },
+      { kind: "calendar", title: "Daily challenge" },
+    ],
+    privacy: {
+      lastUpdated: "2026-12-10",
+      summary:
+        "Clear Path is free to play and supported by ads. There is no account, and we never ask for your name, email or contacts. Your levels, stars and settings are stored on your phone. Google services in the app process device information to show ads, count anonymous usage and report crashes.",
+      collectsPersonalData: false,
+      accountRequired: false,
+      showsAds: true,
+      usesAnalytics: true,
+      sharesWithThirdParties: true,
+      childDirected: false,
+      dataPoints: [
+        { type: "Game progress and settings", purpose: "Levels, stars, daily puzzles, unfinished games and your sound and theme choices are stored on your phone. We have no server that receives them. If Android backup is switched on, Google may keep a copy in your own Google account so it can be restored on a new phone." },
+        { type: "Advertising ID and device information", purpose: "Google AdMob uses your advertising ID, IP address (which can show your approximate location), device information and how you interact with ads to show and measure ads and prevent fraud. Where the law requires it, the app asks for your consent first, and you can change your answer under Settings, Ad choices." },
+        { type: "App usage", purpose: "Google Firebase Analytics records events such as a level being started or finished, with an app instance ID that is not linked to your name, so we can see which levels are too hard." },
+        { type: "Crash reports", purpose: "Google Firebase Crashlytics records technical details and an installation ID when the app fails, so we can fix the problem." },
+      ],
+      thirdParties: [
+        { name: "Google AdMob", purpose: "Advertising and ad consent", policyUrl: "https://policies.google.com/privacy" },
+        { name: "Google Firebase (Analytics, Crashlytics)", purpose: "Anonymous usage analytics and crash reporting", policyUrl: "https://firebase.google.com/support/privacy" },
+      ],
+      dataDeletion: {
+        summary: "Your progress lives on your phone, so you can erase it yourself at any time.",
+        steps: [
+          "In the app, open Settings and choose Reset progress. This erases your levels, stars and daily puzzles.",
+          "To erase everything, including settings, uninstall the app or clear its storage in your phone's settings.",
+          "To remove the advertising ID, open your phone's Settings, then Privacy, then Ads, and delete or reset it.",
+          "For anything else, email us and we will reply within 30 days.",
+        ],
+      },
+    },
+  },
+  {
     slug: "cards-29",
     name: "Cards 29",
     tagline: "The classic Twenty-Nine card game — offline or online.",
