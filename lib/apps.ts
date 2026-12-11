@@ -1132,6 +1132,72 @@ export const apps: App[] = [
     },
   },
   {
+    slug: "screwy-paws",
+    name: "Screwy Paws",
+    tagline: "Unscrew the boards, free the pets.",
+    category: "Games",
+    status: "coming-soon",
+    platforms: ["Android"],
+    accent: { from: "#FFC93F", to: "#F08A24", ink: "#21170E" },
+    glyph: "star",
+    iconSrc: "/apps/screwy-paws/icon.png",
+    screenshots: [
+      "/apps/screwy-paws/screens/01-play.png",
+      "/apps/screwy-paws/screens/02-swing.png",
+      "/apps/screwy-paws/screens/03-friends.png",
+      "/apps/screwy-paws/screens/04-daily.png",
+      "/apps/screwy-paws/screens/05-dark.png",
+    ],
+    version: "0.1.0",
+    updated: "2026-12-11",
+    short:
+      "A screw puzzle with pets to free: take out the screws in the right order and let the boards fall. 5,000 levels plus a new puzzle every day.",
+    description: [
+      "A pet is waiting behind the boards. Tap a screw and it flies to the box of its color, or waits in the tray when there is no open box. Take out every screw to set your new friend free.",
+      "There is no timer and there are no lives to lose, and undo is free and unlimited. Every one of the 5,000 levels can be won without boosters.",
+    ],
+    features: [
+      { icon: "star", title: "Friends to free", body: "Free 88 pets as you play, and 6 party friends who only come to the daily puzzle." },
+      { icon: "calendar", title: "A new puzzle every day", body: "Play the daily puzzle and build a streak. Missed a day? Play it later and the streak joins up again." },
+      { icon: "spark", title: "New twists", body: "Ice, ropes, locks and shutters join in as the levels go up." },
+      { icon: "leaf", title: "Unlimited undo", body: "Take back as many screws as you want. Undo never costs an ad." },
+    ],
+    screens: [
+      { kind: "stat", title: "Levels" },
+      { kind: "calendar", title: "Daily puzzle" },
+    ],
+    privacy: {
+      lastUpdated: "2026-12-11",
+      summary:
+        "Screwy Paws is free to play and supported by ads. There is no account, and we never ask for your name, email or contacts. Your levels, friends and settings are stored on your phone. Google services in the app process device information to show ads, count anonymous usage and report crashes.",
+      collectsPersonalData: false,
+      accountRequired: false,
+      showsAds: true,
+      usesAnalytics: true,
+      sharesWithThirdParties: true,
+      childDirected: false,
+      dataPoints: [
+        { type: "Game progress and settings", purpose: "Levels, daily puzzles, unfinished games, the friend on your home screen and your sound, vibration and theme choices are stored on your phone. We have no server that receives them. If Android backup is switched on, Google may keep a copy in your own Google account so it can be restored on a new phone." },
+        { type: "Advertising ID and device information", purpose: "Google AdMob uses your advertising ID, IP address (which can show your approximate location), device information, diagnostics and how you interact with the app and its ads to show and measure ads and prevent fraud. Where the law requires it, the app asks for your consent first, and you can change your answer under Settings, Ad privacy choices." },
+        { type: "App usage", purpose: "Google Firebase Analytics records events such as a level being started or finished, a booster being used or a friend being put on the home screen, with an app instance ID that is not linked to your name, so we can see which levels are too hard." },
+        { type: "Crash reports", purpose: "Google Firebase Crashlytics records technical details and an installation ID when the app fails, so we can fix the problem." },
+      ],
+      thirdParties: [
+        { name: "Google AdMob", purpose: "Advertising and ad consent", policyUrl: "https://policies.google.com/privacy" },
+        { name: "Google Firebase (Analytics, Crashlytics)", purpose: "Anonymous usage analytics and crash reporting", policyUrl: "https://firebase.google.com/support/privacy" },
+      ],
+      dataDeletion: {
+        summary: "Your progress lives on your phone, so you can erase it yourself at any time.",
+        steps: [
+          "In the app, open Settings and choose Reset progress. This erases your levels, daily puzzles and unfinished games.",
+          "To erase everything, including settings, uninstall the app or clear its storage in your phone's settings.",
+          "To remove the advertising ID, open your phone's Settings, then Privacy, then Ads, and delete or reset it.",
+          "For anything else, email us and we will reply within 30 days.",
+        ],
+      },
+    },
+  },
+  {
     slug: "cards-29",
     name: "Cards 29",
     tagline: "The classic Twenty-Nine card game — offline or online.",
