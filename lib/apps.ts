@@ -1002,7 +1002,7 @@ export const apps: App[] = [
     name: "Arrow Glide",
     tagline: "Untangle the arrows. One clear path at a time.",
     category: "Games",
-    status: "coming-soon",
+    status: "live",
     platforms: ["Android"],
     accent: { from: "#5B7FF7", to: "#2F5BEA", ink: "#0C1A4A" },
     glyph: "arrow",
@@ -1015,6 +1015,7 @@ export const apps: App[] = [
       "/apps/arrow-glide/screens/05-big.png",
       "/apps/arrow-glide/screens/06-dark.png",
     ],
+    storeUrl: "https://play.google.com/store/apps/details?id=com.mobilemint.clearpath",
     version: "0.5.1",
     updated: "2026-12-11",
     short:
