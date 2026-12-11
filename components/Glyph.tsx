@@ -114,6 +114,7 @@ const paths: Record<string, JSX.Element> = {
       <path d="m8.2 11 7-3.8M8.2 13l7 3.8" />
     </>
   ),
+  calendar: <path d="M5 6h14v14H5zM5 10.5h14M9 3.5V8M15 3.5V8" />,
   crescent: (
     <>
       <path d="M16.5 4.2a8 8 0 1 0 3.3 11.4A6.5 6.5 0 0 1 16.5 4.2Z" />

@@ -1065,6 +1065,72 @@ export const apps: App[] = [
     },
   },
   {
+    slug: "color-tube",
+    name: "Color Tube",
+    tagline: "Pour, sort, and fill every tube with one color.",
+    category: "Games",
+    status: "coming-soon",
+    platforms: ["Android"],
+    accent: { from: "#FFD21F", to: "#F0A500", ink: "#12292F" },
+    glyph: "star",
+    iconSrc: "/apps/color-tube/icon.png",
+    screenshots: [
+      "/apps/color-tube/screens/01-pour.png",
+      "/apps/color-tube/screens/02-daily.png",
+      "/apps/color-tube/screens/03-mystery.png",
+      "/apps/color-tube/screens/04-looks.png",
+      "/apps/color-tube/screens/05-dark.png",
+    ],
+    version: "0.1.0",
+    updated: "2026-12-11",
+    short:
+      "A calm water sort puzzle: pour colors from tube to tube until each one holds a single color. 1,000 levels plus a new puzzle every day.",
+    description: [
+      "Color Tube is a calm water sort puzzle. Tap a tube and pour its color onto the same color or into an empty tube. When a tube holds just one color, a cork closes it. Cork them all to win.",
+      "There is no timer and there are no lives to lose, and you can undo every pour. The 1,000 levels grow from two colors to twelve, and every one can be won without hints or extra tubes.",
+    ],
+    features: [
+      { icon: "calendar", title: "A new puzzle every day", body: "Play the daily puzzle and build a streak. Missed a day? Play it later and the streak joins up again." },
+      { icon: "spark", title: "Mystery levels", body: "Hidden layers show their color only when they reach the top." },
+      { icon: "leaf", title: "Unlimited undo", body: "Take back as many pours as you want. Undo never costs an ad." },
+      { icon: "star", title: "Your own look", body: "Earn stars to unlock new tube shapes and backgrounds. Stars are never spent." },
+    ],
+    screens: [
+      { kind: "stat", title: "Levels" },
+      { kind: "calendar", title: "Daily puzzle" },
+    ],
+    privacy: {
+      lastUpdated: "2026-12-11",
+      summary:
+        "Color Tube is free to play and supported by ads. There is no account, and we never ask for your name, email or contacts. Your levels, stars and settings are stored on your phone. Google services in the app process device information to show ads, count anonymous usage and report crashes.",
+      collectsPersonalData: false,
+      accountRequired: false,
+      showsAds: true,
+      usesAnalytics: true,
+      sharesWithThirdParties: true,
+      childDirected: false,
+      dataPoints: [
+        { type: "Game progress and settings", purpose: "Levels, stars, daily puzzles, unfinished games and your sound, theme, tube and background choices are stored on your phone. We have no server that receives them. If Android backup is switched on, Google may keep a copy in your own Google account so it can be restored on a new phone." },
+        { type: "Advertising ID and device information", purpose: "Google AdMob uses your advertising ID, IP address (which can show your approximate location), device information and how you interact with ads to show and measure ads and prevent fraud. Where the law requires it, the app asks for your consent first, and you can change your answer under Settings, Ad privacy choices." },
+        { type: "App usage", purpose: "Google Firebase Analytics records events such as a level being started or finished, a hint being used or a new look being chosen, with an app instance ID that is not linked to your name, so we can see which levels are too hard." },
+        { type: "Crash reports", purpose: "Google Firebase Crashlytics records technical details and an installation ID when the app fails, so we can fix the problem." },
+      ],
+      thirdParties: [
+        { name: "Google AdMob", purpose: "Advertising and ad consent", policyUrl: "https://policies.google.com/privacy" },
+        { name: "Google Firebase (Analytics, Crashlytics)", purpose: "Anonymous usage analytics and crash reporting", policyUrl: "https://firebase.google.com/support/privacy" },
+      ],
+      dataDeletion: {
+        summary: "Your progress lives on your phone, so you can erase it yourself at any time.",
+        steps: [
+          "In the app, open Settings and choose Reset progress. This erases your levels, stars, daily puzzles and unfinished games.",
+          "To erase everything, including settings, uninstall the app or clear its storage in your phone's settings.",
+          "To remove the advertising ID, open your phone's Settings, then Privacy, then Ads, and delete or reset it.",
+          "For anything else, email us and we will reply within 30 days.",
+        ],
+      },
+    },
+  },
+  {
     slug: "cards-29",
     name: "Cards 29",
     tagline: "The classic Twenty-Nine card game — offline or online.",
