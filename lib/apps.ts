@@ -1148,8 +1148,8 @@ export const apps: App[] = [
       "/apps/screwy-paws/screens/04-daily.png",
       "/apps/screwy-paws/screens/05-dark.png",
     ],
-    version: "0.1.0",
-    updated: "2026-12-11",
+    version: "1.0.0",
+    updated: "2026-12-30",
     short:
       "A screw puzzle with pets to free: take out the screws in the right order and let the boards fall. 5,000 levels plus a new puzzle every day.",
     description: [
@@ -1160,6 +1160,7 @@ export const apps: App[] = [
       { icon: "star", title: "Friends to free", body: "Free 88 pets as you play, and 6 party friends who only come to the daily puzzle." },
       { icon: "calendar", title: "A new puzzle every day", body: "Play the daily puzzle and build a streak. Missed a day? Play it later and the streak joins up again." },
       { icon: "spark", title: "New twists", body: "Ice, ropes, locks and shutters join in as the levels go up." },
+      { icon: "spark", title: "Dress up your friends", body: "Win coins and choose hats, glasses, scarves and new views from the window." },
       { icon: "leaf", title: "Unlimited undo", body: "Take back as many screws as you want. Undo never costs an ad." },
     ],
     screens: [
@@ -1167,9 +1168,9 @@ export const apps: App[] = [
       { kind: "calendar", title: "Daily puzzle" },
     ],
     privacy: {
-      lastUpdated: "2026-12-11",
+      lastUpdated: "2026-12-30",
       summary:
-        "Screwy Paws is free to play and supported by ads. There is no account, and we never ask for your name, email or contacts. Your levels, friends and settings are stored on your phone. Google services in the app process device information to show ads, count anonymous usage and report crashes.",
+        "Screwy Paws is free to play, supported by ads and optional purchases. There is no account, and we never ask for your name, email or contacts. Your levels, friends, coins and settings are stored on your phone. Google services in the app process device information to show ads, handle purchases, count anonymous usage and report crashes.",
       collectsPersonalData: false,
       accountRequired: false,
       showsAds: true,
@@ -1177,20 +1178,22 @@ export const apps: App[] = [
       sharesWithThirdParties: true,
       childDirected: false,
       dataPoints: [
-        { type: "Game progress and settings", purpose: "Levels, daily puzzles, unfinished games, the friend on your home screen and your sound, vibration and theme choices are stored on your phone. We have no server that receives them. If Android backup is switched on, Google may keep a copy in your own Google account so it can be restored on a new phone." },
+        { type: "Game progress and settings", purpose: "Levels, daily puzzles, unfinished games, your coins, items and outfits, the friend on your home screen and your sound, vibration and theme choices are stored on your phone. We have no server that receives them. If Android backup is switched on, Google may keep a copy in your own Google account so it can be restored on a new phone." },
         { type: "Advertising ID and device information", purpose: "Google AdMob uses your advertising ID, IP address (which can show your approximate location), device information, diagnostics and how you interact with the app and its ads to show and measure ads and prevent fraud. Where the law requires it, the app asks for your consent first, and you can change your answer under Settings, Ad privacy choices." },
         { type: "App usage", purpose: "Google Firebase Analytics records events such as a level being started or finished, a booster being used or a friend being put on the home screen, with an app instance ID that is not linked to your name, so we can see which levels are too hard." },
+        { type: "Purchases", purpose: "You can buy optional items through Google Play. Google handles the payment and we never see your card or bank details. The app receives from Google which product was bought and a purchase token, and keeps them on your phone so that you get what you paid for. We also record which product was bought in Google Analytics for Firebase, which may collect the price and currency as well, to understand how the app is used. To ask for a refund, use Google Play or write to us." },
         { type: "Crash reports", purpose: "Google Firebase Crashlytics records technical details and an installation ID when the app fails, so we can fix the problem." },
       ],
       thirdParties: [
+        { name: "Google Play", purpose: "Payments for optional purchases", policyUrl: "https://policies.google.com/privacy" },
         { name: "Google AdMob", purpose: "Advertising and ad consent", policyUrl: "https://policies.google.com/privacy" },
         { name: "Google Firebase (Analytics, Crashlytics)", purpose: "Anonymous usage analytics and crash reporting", policyUrl: "https://firebase.google.com/support/privacy" },
       ],
       dataDeletion: {
         summary: "Your progress lives on your phone, so you can erase it yourself at any time.",
         steps: [
-          "In the app, open Settings and choose Reset progress. This erases your levels, daily puzzles and unfinished games.",
-          "To erase everything, including settings, uninstall the app or clear its storage in your phone's settings.",
+          "In the app, open Settings and choose Reset progress. This erases your levels, daily puzzles and unfinished games. Your coins and items stay.",
+          "To erase everything, including settings, coins and items, uninstall the app or clear its storage in your phone's settings.",
           "To remove the advertising ID, open your phone's Settings, then Privacy, then Ads, and delete or reset it.",
           "For anything else, email us and we will reply within 30 days.",
         ],
